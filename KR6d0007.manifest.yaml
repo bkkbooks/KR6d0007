@@ -27,7 +27,7 @@ editions:
 - short: T
 assets:
   parts:
-  - {seq: 0, filename: KR6d0007_000.yaml, hash: 'sha256:e3040c41a48dc9d3efb25ceea6ab2c42a564a162e122c6bcf6eb1f6b09a44135'}
+  - {seq: 0, filename: KR6d0007_000.yaml, hash: 'sha256:99fd53d63c08a4a8dcac4ceaff755a72db23dca90db184aa5e5bf18e1119547d'}
   - {seq: 1, filename: KR6d0007_001.yaml, hash: 'sha256:ce805288a53c9cd91a5a649fecdbd4e066857bb00e3a737c22bef14c9bcffa78'}
   - {seq: 2, filename: KR6d0007_002.yaml, hash: 'sha256:b03f6adbe411053e9ebe0419284cd493c19ed3a50422899448522ebe6e0232e4'}
   - {seq: 3, filename: KR6d0007_003.yaml, hash: 'sha256:ddd6bd9ea5440b4bfee9d8e47dd226f09ff676bb5af5e86eb3729f5136a0ce8b'}
@@ -49,7 +49,7 @@ assets:
   - {seq: 19, filename: KR6d0007_019.yaml, hash: 'sha256:6ea092015dfb3b5c37d0c8e3128c3b76f2809c758457440ef10e02d785752def'}
   - {seq: 20, filename: KR6d0007_020.yaml, hash: 'sha256:6684a2e7527a9e4b784ba0062611d68b1a82c94e28598378407894debd14f05d'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6d0007_000.markers.yaml, hash: 'sha256:91a6bc63d71e461f2d7c2d7752726a0ecc7163331f5a207d84ea6b355bc6afa1'}
+  - {seq: 0, role: markers, filename: assets/KR6d0007_000.markers.yaml, hash: 'sha256:57b9f0e50a8c7213dcb21859c25a9fbca850bf47fbb60f5957bbf8fc2bcf8945'}
   - {seq: 1, role: markers, filename: assets/KR6d0007_001.markers.yaml, hash: 'sha256:f9c6f29f6d39437a17373d9a20b02e627ee419b193f4adcf070b68d6ed39920f'}
   - {seq: 2, role: markers, filename: assets/KR6d0007_002.markers.yaml, hash: 'sha256:3579b88c8363d655b7669d9fc4291469ac7e2ae40fa2b52296baf8ede7f69b7d'}
   - {seq: 3, role: markers, filename: assets/KR6d0007_003.markers.yaml, hash: 'sha256:210043f9c17ef7ec9d01d96d7098304cc82dcc20d1b6e1a935ee95e551a4d5e2'}
@@ -75,7 +75,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6d0007_T_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 釋籤緣起序
@@ -281,7 +281,7 @@ table_of_contents:
   label: 法華玄義釋籤卷第二十
   type: juan
   level: 1
-hash: sha256:890a827ecb088fcd5f72e0e79ffd67dc1fb42a7f84d9599d3b7430d59676f223
+hash: sha256:b6322f2ed3ba7814922ac0fef1e188c1c09b9ac530e133cde5fe1a688588d24b
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20

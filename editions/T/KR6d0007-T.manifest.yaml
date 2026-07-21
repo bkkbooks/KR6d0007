@@ -19,7 +19,7 @@ metadata:
     short: T
 assets:
   parts:
-  - {seq: 0, filename: KR6d0007_000-T.yaml, hash: 'sha256:f08c33581b7a4e3619d789205f66b6d272551d4619348cde71d8b36948d12bc1'}
+  - {seq: 0, filename: KR6d0007_000-T.yaml, hash: 'sha256:249e6a9449bd017fcf93b134206e2d4624d92cdc236796c95d5fe8cb40870cb8'}
   - {seq: 1, filename: KR6d0007_001-T.yaml, hash: 'sha256:dd1e9583ae23c0baec170a86b0447e5b514f633cd74ba35a3f006fd89fe6c703'}
   - {seq: 2, filename: KR6d0007_002-T.yaml, hash: 'sha256:4dbc36cff3ba4c01088008dcc4443d0f132373d0e9f2614020f8dac63ff055ce'}
   - {seq: 3, filename: KR6d0007_003-T.yaml, hash: 'sha256:a8ef2ef873e6d56011cf4ef8ed5681529d4adc2152863d265b730a5516d2120d'}
@@ -41,7 +41,7 @@ assets:
   - {seq: 19, filename: KR6d0007_019-T.yaml, hash: 'sha256:26e289900096ed0a04a324aba826e6b2d5d35c13f53cab5c0f7c18bd4db9ab49'}
   - {seq: 20, filename: KR6d0007_020-T.yaml, hash: 'sha256:cf3d945149b79a3cf098fc6e1ed08aaf456a6c81779db09e99e61b9de6462f29'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6d0007_000-T.markers.yaml, hash: 'sha256:5fbfee5bec48eeb59f63807405029ca6f5de5a856a184a3ed8be6ab9aedaea26'}
+  - {seq: 0, role: markers, filename: assets/KR6d0007_000-T.markers.yaml, hash: 'sha256:b921e244740fe0b4b222a242bb79806ade6f772b09127447705cc3791ae74d8f'}
   - {seq: 1, role: markers, filename: assets/KR6d0007_001-T.markers.yaml, hash: 'sha256:80c67c88fd3e6fa16d567cc471b310e39b175a996263fadfcab09bcddba90db9'}
   - {seq: 2, role: markers, filename: assets/KR6d0007_002-T.markers.yaml, hash: 'sha256:400620df959d541a8d1d3875edecb73520bc579441e8503fbbb0ca8b7769f532'}
   - {seq: 3, role: markers, filename: assets/KR6d0007_003-T.markers.yaml, hash: 'sha256:e6f6bac5d74c37e5403eddaf7fdec2a4fc057defb01033e83a9233f4b0c02905'}
@@ -67,7 +67,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6d0007_T_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 釋籤緣起序
@@ -273,4 +273,4 @@ table_of_contents:
   label: 法華玄義釋籤卷第二十
   type: juan
   level: 1
-hash: sha256:a9ee24b84019b172df96338b8dadb4dd00f665ad90c9afd8b068f0db4297d5ed
+hash: sha256:240dd7426280b5fc298d4c71db220d55a8d5dce532f989fad7465b8df8c0fb5c

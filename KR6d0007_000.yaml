@@ -1,13 +1,10 @@
 canonical_identifier: bkk:krp/KR6d0007/t/v1/juan/0
 seq: 0
-front:
+body:
   text: 釋籤緣起序君山除饉男普門子屬辭四教成列開合之旨蘊乎其中十子既往幽贊之功在人方絶惟三轉遂周一乘載導經文顯而約玄記博而深後進難窺蒙求尚壅不遠而復存乎其時我哲匠湛然公當之矣公孩提秀發志學名成淵解得於自心博贍振於先達無適不可以虛受人洎毗壇以至於國清其從如雲矣間者島夷作難海山不寧徇法之多仄身巖宇或謂身危法喪莫如奉法全身僶俯遂行暴露原野是樂法者請益悅隨且法實無邊身則有待弘敷未暇籤訪有憑因籤以釋思逸功倍美哉洋洋乎登門者肯綮未嘗望涯者恥躬不逮乘是以訓文其可廢耶先德既詳雖大科不舉諸生未達在小疑必疏凡十卷不忘於本以天台命家善繼其宗以釋籤順學信所謂觀象得意俾昏作明永代不朽者也普早歲在塵後時從道徒欲擊其大節獨不愧於心乎天王越在陜郛之明年甲辰歲紀月貞於相
   hash: sha256:9ba9b70f759670398425a60f9ed7dc13ada46ada9fdaaf546c74cbe0abbb4ddf
   markers:
   - {type: 序, offset: 0, content: 釋籤緣起序, id: KR6d0007_T_000-mulu-1, level: '1'}
-body:
-  text: ''
-  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 metadata:
   title: 法華玄義釋籤
   edition:
@@ -16,4 +13,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/T/T33/T33n1717.xml
     old_id: T33n1717
-hash: sha256:e3040c41a48dc9d3efb25ceea6ab2c42a564a162e122c6bcf6eb1f6b09a44135
+hash: sha256:99fd53d63c08a4a8dcac4ceaff755a72db23dca90db184aa5e5bf18e1119547d
